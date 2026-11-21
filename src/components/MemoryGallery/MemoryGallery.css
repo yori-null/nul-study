@@ -210,9 +210,22 @@
   letter-spacing: 0.14em;
 }
 
+/* centre a lonely last card */
+.mem__grid li:last-child:nth-child(3n + 1) {
+  grid-column: 2;
+}
+
 @media (max-width: 860px) {
   .mem__grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .mem__grid li:last-child:nth-child(3n + 1) {
+    grid-column: auto;
+  }
+  .mem__grid li:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    width: min(100%, 320px);
+    justify-self: center;
   }
 }
 

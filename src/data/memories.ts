@@ -30,6 +30,7 @@ export const memories: Memory[] = [
   { type: 'image', src: 'assets/memories/letters.jpg', caption: 'Letters hidden in a sketch', note: 'Some messages only we can read.' },
   { type: 'image', src: 'assets/memories/stickers.jpg', caption: 'A pile of tiny friends', note: 'Every one of them has a face worth smiling at.' },
   { type: 'image', src: 'assets/memories/taj-academy.jpg', caption: 'Taj Academy', note: 'Don’t forget our home.' },
+  { type: 'image', src: 'assets/memories/first-heart.jpg', caption: 'One little red heart', note: '18/10 · 11:10 PM — the heart that started it all.' },
 ];
 
 /** Shown when the visitor taps the tree in the Sky Garden. */
@@ -40,4 +41,5 @@ export const treeMemories: string[] = [
   'Letters hidden in a sketch — some messages only we can read.',
   'A mountain of tiny dog and cat stickers.',
   'Taj Academy. Don’t forget our home.',
+  'One little red heart, 18/10 at 11:10 PM.',
 ];
