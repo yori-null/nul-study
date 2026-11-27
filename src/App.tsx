@@ -10,6 +10,7 @@ import MemoryGallery from './components/MemoryGallery/MemoryGallery';
 import MiniGame from './components/MiniGame/MiniGame';
 import Gifts from './components/Gifts/Gifts';
 import ReactionCenter from './components/ReactionCenter/ReactionCenter';
+import LoveClock from './components/LoveClock/LoveClock';
 import FinalSurprise from './components/FinalSurprise/FinalSurprise';
 import MusicPlayer from './components/MusicPlayer/MusicPlayer';
 import { Cursor, Toaster, FloatingBubbles, TopBar, ChapterNav } from './components/Chrome/Chrome';
@@ -62,6 +63,7 @@ export default function App() {
             <MiniGame />
             <Gifts />
             <ReactionCenter />
+            <LoveClock />
             <FinalSurprise />
           </main>
         </>

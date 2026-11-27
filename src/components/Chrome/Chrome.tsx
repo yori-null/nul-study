@@ -169,6 +169,7 @@ export const CHAPTERS = [
   { id: 'game', label: 'Mini-game' },
   { id: 'gifts', label: 'Little boxes' },
   { id: 'feelings', label: 'Feelings' },
+  { id: 'love-clock', label: 'Sky clock' },
   { id: 'finale', label: 'One more thing' },
 ];
 
