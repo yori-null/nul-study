@@ -95,7 +95,7 @@ export function canNotify(): boolean {
   return notificationsSupported() && Notification.permission === 'granted';
 }
 
-const ICON = `${import.meta.env.BASE_URL}favicon.svg`;
+const ICON = `${import.meta.env.BASE_URL}favicon.png`;
 let workerReady: Promise<ServiceWorkerRegistration | null> | null = null;
 
 /** Registers sw.js once (served from the site root) and resolves when it is active. */
