@@ -9,6 +9,7 @@ import SkyGarden from './components/SkyGarden/SkyGarden';
 import MemoryGallery from './components/MemoryGallery/MemoryGallery';
 import MiniGame from './components/MiniGame/MiniGame';
 import Gifts from './components/Gifts/Gifts';
+import PinkBloom from './components/PinkBloom/PinkBloom';
 import ReactionCenter from './components/ReactionCenter/ReactionCenter';
 import FinalSurprise from './components/FinalSurprise/FinalSurprise';
 import MusicPlayer from './components/MusicPlayer/MusicPlayer';
@@ -61,6 +62,7 @@ export default function App() {
             <MemoryGallery />
             <MiniGame />
             <Gifts />
+            <PinkBloom />
             <ReactionCenter />
             <FinalSurprise />
           </main>
