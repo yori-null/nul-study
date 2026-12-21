@@ -168,6 +168,7 @@ export const CHAPTERS = [
   { id: 'memories', label: 'Memories' },
   { id: 'game', label: 'Mini-game' },
   { id: 'gifts', label: 'Little boxes' },
+  { id: 'pink-bloom', label: 'Pink bloom' },
   { id: 'feelings', label: 'Feelings' },
   { id: 'finale', label: 'One more thing' },
 ];
